@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Xenopeats app</title>
+<meta name="description" content="The Android app for Xeno, the furry desk robot.">
+<meta name="theme-color" content="#26343B">
+<!-- When the app is on Google Play, replace the download link below with its Play Store address.
+     The QR code on every Xeno opens this page, so its address must stay the same. -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #101417; color: #EDF1F3; font: 17px/1.5 "Source Sans 3", Roboto, system-ui, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding-bottom: 48px; }
+  .hero { position: relative; background: #26343B; }
+  .hero img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 1300; }
+  .hero::after { content: ""; position: absolute; inset: 84% 0 0; background: linear-gradient(transparent, #101417); }
+  section { padding: 0 24px; }
+  h1 { font-size: 32px; line-height: 1.15; margin-bottom: 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  .soft { color: #A3ADB3; }
+  .get { display: block; margin: 24px 0 8px; padding: 16px; border-radius: 14px; background: #B5103F; color: #fff; font-size: 18px; font-weight: 600; text-align: center; text-decoration: none; }
+  .get:hover { background: #9E0031; }
+  .get:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  ol { padding-left: 24px; }
+  li { padding: 4px 0 4px 4px; }
+  #other { display: none; margin-top: 24px; padding: 14px 16px; border-radius: 12px; background: #1A1F23; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero"><img src="xeno.webp" width="1200" height="1300" alt="Xeno, a white furry desk robot with two horns and a small screen for a face"></div>
+  <section>
+    <h1>Connect Xeno to your phone</h1>
+    <p class="soft">With the Xenopeats app, Xeno knows the time, your name and the song you are playing.</p>
+    <p id="other">Xenopeats is only for Android phones. There is no iPhone version yet.</p>
+    <a class="get" href="xenopeats.apk" download>Download for Android</a>
+    <p class="soft">Version 1.2, less than 1 MB, Android 8 or newer</p>
+
+    <h2>How to install it</h2>
+    <ol>
+      <li>Download the app and open the file.</li>
+      <li>The app is not on Google Play yet, so Android may ask you to allow installs from your browser.</li>
+      <li>Open Xenopeats, enter your name and allow Bluetooth and notifications.</li>
+      <li>Keep Xeno on and close by, then tap Connect.</li>
+    </ol>
+
+    <h2>Xeno already has a phone?</h2>
+    <p>Hold the touch sensor on Xeno to open its menu and choose Pair phone. You then have two minutes to connect.</p>
+  </section>
+</main>
+<script>
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) document.getElementById('other').style.display = 'block';
+</script>
+</body>
+</html>
