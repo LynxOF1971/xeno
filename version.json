@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0",
-  "notes": "Brings Xeno 1.9: hold the button 3 seconds for the menu, or 10 seconds to turn Xeno off and on. Also helps you allow the pop-up when Android blocks it.",
+  "versionCode": 13,
+  "versionName": "2.1",
+  "notes": "The app now looks for new versions every time you open it. Also brings Xeno 1.9: hold the button 3 seconds for the menu, or 10 seconds to turn Xeno off and on.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
