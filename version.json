@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "The app now looks for new versions each time you open it. Also in 1.8: pick Xeno's character and its Retro or Modern style separately, and update Xeno itself from the app.",
+  "versionCode": 11,
+  "versionName": "1.9.1",
+  "notes": "Fixes updating Xeno from the app, and choosing Xeno or the Retro style for every character.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
