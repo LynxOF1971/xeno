@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2",
-  "notes": "From now on the app updates itself: tap Update and it downloads and installs, no browser needed. Also brings Xeno 1.9: hold the button 3 seconds for the menu, or 10 seconds to turn Xeno off and on.",
+  "versionCode": 15,
+  "versionName": "2.3",
+  "notes": "A small update to try the app updating itself. Same features as 2.2, with Xeno 1.9 inside.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
