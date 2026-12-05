@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "The app now tells you when there is a new version. Also in this one: Devil, Angel, Angry and Jervis looks for Xeno.",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "Pick Xeno's character and its Retro or Modern style separately, and update Xeno itself from the app.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
