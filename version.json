@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
-  "notes": "Fixes updating Xeno from the app, and choosing Xeno or the Retro style for every character.",
+  "versionCode": 12,
+  "versionName": "2.0",
+  "notes": "Brings Xeno 1.9: hold the button 3 seconds for the menu, or 10 seconds to turn Xeno off and on. Also helps you allow the pop-up when Android blocks it.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
