@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.3",
-  "notes": "A small update to try the app updating itself. Same features as 2.2, with Xeno 1.9 inside.",
+  "versionCode": 16,
+  "versionName": "2.4",
+  "notes": "New: an alarm with a soft melody, Find my Xeno and Find my phone, song titles on Xeno, and a quieter Xeno. Brings Xeno firmware 2.0. Firmware updates now continue after a dropped connection.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
