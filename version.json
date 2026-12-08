@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.8",
-  "notes": "Song titles on Xeno without any special access from music players that allow it, such as lastwave. Play, pause and skip go straight to that player.",
+  "versionCode": 21,
+  "versionName": "2.9",
+  "notes": "New: the Xeno connected card pops up over other apps without the locked setting (tap Allow when Android asks), double tap Xeno's face for the next song and triple tap for the previous one, alarms, Auto sleep and Find my Xeno in Settings, and a simpler character picker. Brings Xeno firmware 2.2.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
