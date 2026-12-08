@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "3.1",
-  "notes": "Xeno has a new face: square eyes plus hearts, sunglasses, stars, music notes, lightning and dollar signs, with eight new moods to pick. The Retro style is gone; every character is smooth now. Comes with Xeno firmware 2.3.",
+  "versionCode": 24,
+  "versionName": "3.2",
+  "notes": "Xeno's new face with eight new moods, and now the app asks to update Xeno to firmware 2.3 by itself as soon as Xeno connects.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
