@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5",
-  "notes": "New: up to five alarms, and Auto sleep (5, 10, 15 minutes or never) in the app and on Xeno. Xeno's clock keeps following your phone. Brings Xeno firmware 2.1.",
+  "versionCode": 18,
+  "versionName": "2.6",
+  "notes": "New: the Xeno connected card pops up every time Xeno connects, and after unlocking if the phone was locked. Also in 2.5: up to five alarms and Auto sleep, with Xeno firmware 2.1.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
