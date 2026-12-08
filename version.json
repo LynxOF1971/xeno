@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.6",
-  "notes": "New: the Xeno connected card pops up every time Xeno connects, and after unlocking if the phone was locked. Also in 2.5: up to five alarms and Auto sleep, with Xeno firmware 2.1.",
+  "versionCode": 19,
+  "versionName": "2.7",
+  "notes": "Song titles: if Android blocks notification access, the app now shows the steps to unlock it (App info, three dots, Allow restricted settings). Includes the 2.6 pop-up on every connect, and 2.5's alarms and Auto sleep with Xeno firmware 2.1.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
