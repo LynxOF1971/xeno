@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.2",
-  "notes": "Xeno's new face with eight new moods, and now the app asks to update Xeno to firmware 2.3 by itself as soon as Xeno connects.",
+  "versionCode": 25,
+  "versionName": "3.3",
+  "notes": "Xeno now shows your phone calls: a buzzing phone while it rings, the handset with a timer during the call, and a hung-up handset when it ends. All 18 of Xeno's moods are in the app. Comes with Xeno firmware 2.4.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
