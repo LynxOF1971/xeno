@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.9",
-  "notes": "New: the Xeno connected card pops up over other apps without the locked setting (tap Allow when Android asks), double tap Xeno's face for the next song and triple tap for the previous one, alarms, Auto sleep and Find my Xeno in Settings, and a simpler character picker. Brings Xeno firmware 2.2.",
+  "versionCode": 22,
+  "versionName": "3.0",
+  "notes": "A refined look: Settings in tidy cards, a cleaner home screen, and smooth motion when you tap. Everything from 2.9 is still here, with Xeno firmware 2.2.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
