@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.5",
-  "notes": "Three new characters join Xeno: Dash (one glowing line), Mochi (round eyes) and Luna (a cat), each with all 18 moods. Devil, Angel, Angry and J.A.R.V.I.S. are retired. Comes with Xeno firmware 2.5.",
+  "versionCode": 28,
+  "versionName": "3.6",
+  "notes": "After every update the app now shows a short What's new card, with a little animation of what was added and what was removed. You can open it again in Settings. Xeno stays on firmware 2.5.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
