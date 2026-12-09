@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "3.3",
-  "notes": "Xeno now shows your phone calls: a buzzing phone while it rings, the handset with a timer during the call, and a hung-up handset when it ends. All 18 of Xeno's moods are in the app. Comes with Xeno firmware 2.4.",
+  "versionCode": 26,
+  "versionName": "3.4",
+  "notes": "When you first open the app, pick which Xeno is on your desk: Xeno, Moo or Leafy. Then your name and birthday, with a back button on each step. Comes with Xeno firmware 2.4.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
