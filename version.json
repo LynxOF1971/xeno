@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "3.4",
-  "notes": "When you first open the app, pick which Xeno is on your desk: Xeno, Moo or Leafy. Then your name and birthday, with a back button on each step. Comes with Xeno firmware 2.4.",
+  "versionCode": 27,
+  "versionName": "3.5",
+  "notes": "Three new characters join Xeno: Dash (one glowing line), Mochi (round eyes) and Luna (a cat), each with all 18 moods. Devil, Angel, Angry and J.A.R.V.I.S. are retired. Comes with Xeno firmware 2.5.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
