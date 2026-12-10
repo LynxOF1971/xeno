@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "3.7",
-  "notes": "The home screen now shows your own Xeno: plain, Moo or Leafy. Characters are picked from cards with live faces, with a glowing ring and a cheer. Xeno stays on firmware 2.5.",
+  "versionCode": 30,
+  "versionName": "3.8",
+  "notes": "Xeno friends: put two Xenos side by side to ask to be friends, or share a friend code to be friends from far away. Then send messages to a friend's Xeno, up to 3 friends. Brings Xeno firmware 2.6, which shows them with an envelope.",
   "url": "https://lynxof1971.github.io/xeno/"
 }

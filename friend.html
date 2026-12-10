@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Be Xeno friends</title>
+<meta name="description" content="A friend wants their Xeno and yours to send each other messages.">
+<meta name="theme-color" content="#101417">
+<meta name="referrer" content="no-referrer">
+<!-- A friend code from the Xenopeats app (Friends.java). Everything after # stays in the browser: it is never sent
+     to this server. The button hands it to the app as xenopeats://friend/<code>. -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #101417; color: #EDF1F3; font: 17px/1.5 "Source Sans 3", Roboto, system-ui, sans-serif; min-height: 100vh; display: flex; }
+  main { max-width: 440px; margin: auto; padding: 40px 24px; text-align: center; }
+  .badge { width: 88px; height: 88px; margin: 0 auto 24px; border-radius: 50%; background: #B5103F; display: grid; place-items: center; font-size: 40px; font-weight: 700; color: #fff;
+           box-shadow: 0 0 0 10px rgba(181, 16, 63, .16), 0 0 0 22px rgba(181, 16, 63, .07); animation: pop .6s cubic-bezier(.2, 1.6, .4, 1) both; }
+  @keyframes pop { from { transform: scale(.6); opacity: 0; } }
+  h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; }
+  .soft { color: #A3ADB3; }
+  .open { display: block; margin: 28px 0 12px; padding: 16px; border-radius: 14px; background: #B5103F; color: #fff; font-size: 18px; font-weight: 600; text-decoration: none; }
+  .open:hover { background: #9E0031; }
+  .open:focus-visible, .get:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .get { display: block; padding: 14px; border-radius: 14px; background: #1A1F23; color: #EDF1F3; text-decoration: none; }
+  .small { font-size: 14px; margin-top: 20px; }
+  #bad { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div id="good">
+    <div class="badge" id="letter" aria-hidden="true">X</div>
+    <h1><span id="who">A friend</span> wants to be Xeno friends</h1>
+    <p class="soft">Once you are friends, your Xenos can send each other messages from the Xenopeats app.</p>
+    <a class="open" id="open" href="#">Open in Xenopeats</a>
+    <a class="get" href="./">I don't have the app yet</a>
+    <p class="soft small">After installing it, come back to this page and tap Open in Xenopeats.</p>
+  </div>
+  <div id="bad">
+    <h1>This friend link is not complete</h1>
+    <p class="soft">Ask your friend to share their friend code again from the Xenopeats app.</p>
+    <a class="get" href="./" style="margin-top:28px">Get the Xenopeats app</a>
+  </div>
+</main>
+<script>
+  (function () {
+    var code = location.hash.slice(1).trim();
+    var name = "", ok = false;
+    try {
+      var b = atob(code.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((code.length + 3) % 4));
+      ok = b.length >= 34 && b.charCodeAt(0) === 1 && /^[A-Za-z0-9_-]+$/.test(code);
+      var bytes = new Uint8Array(b.length - 34);
+      for (var i = 34; i < b.length; i++) bytes[i - 34] = b.charCodeAt(i);
+      name = new TextDecoder().decode(bytes).trim().slice(0, 20);
+    } catch (e) { ok = false; }
+    if (!ok) {
+      document.getElementById("good").style.display = "none";
+      document.getElementById("bad").style.display = "block";
+      return;
+    }
+    if (name) {
+      document.getElementById("who").textContent = name;
+      document.getElementById("letter").textContent = Array.from(name)[0].toUpperCase();
+      document.title = name + " wants to be Xeno friends";
+    }
+    var app = "xenopeats://friend/" + code;
+    var android = /Android/i.test(navigator.userAgent);
+    var back = location.href.split("#")[0].replace(/friend\.html$/, "");
+    document.getElementById("open").href = android
+      ? "intent://friend/" + code + "#Intent;scheme=xenopeats;package=io.deskbot.app;S.browser_fallback_url=" + encodeURIComponent(back) + ";end"
+      : app;
+  })();
+</script>
+</body>
+</html>
