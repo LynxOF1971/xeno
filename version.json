@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "3.6",
-  "notes": "After every update the app now shows a short What's new card, with a little animation of what was added and what was removed. You can open it again in Settings. Xeno stays on firmware 2.5.",
+  "versionCode": 29,
+  "versionName": "3.7",
+  "notes": "The home screen now shows your own Xeno: plain, Moo or Leafy. Characters are picked from cards with live faces, with a glowing ring and a cheer. Xeno stays on firmware 2.5.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
