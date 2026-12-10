@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "3.8.1",
-  "notes": "Xeno friends: put two Xenos side by side to ask to be friends, or share a friend code to be friends from far away, then send messages to a friend's Xeno (up to 3 friends). Brings Xeno firmware 2.6. Also: app updates now install even when the phone is nearly full.",
+  "versionCode": 32,
+  "versionName": "3.9",
+  "notes": "Eyes that follow you: drag your finger on Xeno's head in the app and its eyes follow, on the phone and on Xeno. Eyes now glide, drift and move with the mood. Brings Xeno firmware 2.7, which also stops Xeno restarting when a friend's message wakes it.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
