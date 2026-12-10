@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "4.2",
-  "notes": "A floating bar at the bottom: jump to Character, Friends or Moods, and open Alarms and sleep or Settings with one tap.",
+  "versionCode": 37,
+  "versionName": "4.3",
+  "notes": "Messages for friends: send to one, some or all three at once, with your recent messages. Character, Friends and Moods are separate pages, and the bar stays put.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
