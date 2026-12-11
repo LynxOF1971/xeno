@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "4.4.1",
-  "notes": "Room to write: Friends opens straight to your message, without the big picture, and the message box comes first.",
+  "versionCode": 43,
+  "versionName": "4.4.2",
+  "notes": "Songs on Xeno, fewer taps: after Get it, the app carries on by itself and opens Xenopeats' own song switch.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
