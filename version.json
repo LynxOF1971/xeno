@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "4.3.2",
-  "notes": "Tabs that listen: Character, Friends or Moods close Alarms and Settings, and you can switch between Alarms and Settings in one tap.",
+  "versionCode": 40,
+  "versionName": "4.3.3",
+  "notes": "Alarms in one place: alarms and Auto sleep live only in the Alarms tab, and Settings keeps everything else.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
