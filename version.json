@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.3.3",
-  "notes": "Alarms in one place: alarms and Auto sleep live only in the Alarms tab, and Settings keeps everything else.",
+  "versionCode": 41,
+  "versionName": "4.4",
+  "notes": "Messages, made lovely: see your words on a little Xeno screen before you send, quick phrases, and recent messages as chat bubbles. Brings Xeno firmware 2.9, which also works with an iPhone over Bluetooth.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
