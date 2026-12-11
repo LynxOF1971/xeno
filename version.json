@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "4.3.1",
-  "notes": "The bar never hides: Alarms and Settings open above it, and any tab takes you straight there.",
+  "versionCode": 39,
+  "versionName": "4.3.2",
+  "notes": "Tabs that listen: Character, Friends or Moods close Alarms and Settings, and you can switch between Alarms and Settings in one tap.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
