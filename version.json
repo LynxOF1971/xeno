@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "4.3",
-  "notes": "Messages for friends: send to one, some or all three at once, with your recent messages. Character, Friends and Moods are separate pages, and the bar stays put.",
+  "versionCode": 38,
+  "versionName": "4.3.1",
+  "notes": "The bar never hides: Alarms and Settings open above it, and any tab takes you straight there.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
