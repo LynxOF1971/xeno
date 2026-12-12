@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "4.4.2",
-  "notes": "Songs on Xeno, fewer taps: after Get it, the app carries on by itself and opens Xenopeats' own song switch.",
+  "versionCode": 44,
+  "versionName": "4.5",
+  "notes": "Xeno on your computer: Xeno 3.0 links xenoPet for Mac and Windows next to your phone, and the Xeno on your screen shows what your Xeno shows.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
