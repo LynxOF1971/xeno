@@ -1,7 +1,7 @@
 {
- "version": "3.0",
- "file": "xeno-3.0.bin",
- "size": 1859408,
- "md5": "20355bd7fe3dab6c03dfc80d103f6c1c",
- "notes": "Link xenoPet for Mac and Windows next to your phone: the Xeno on your computer shows what your Xeno shows."
+ "version": "3.1",
+ "file": "xeno-3.1.bin",
+ "size": 1859648,
+ "md5": "7ca606f828a75ea32df649693e9831df",
+ "notes": "Glitch eyes are now five bars that tear sideways, like in xenoPet."
 }
