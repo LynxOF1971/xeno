@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "4.5.3",
-  "notes": "Flip clock and a livelier Pomodoro: Xeno 3.3's clock cards fold over, and the Pomodoro ring fills while Xeno's eyes watch it.",
+  "versionCode": 48,
+  "versionName": "4.5.4",
+  "notes": "Five new games on Xeno 3.4: Stack, Float, Quick tap, Memory and Tic tac toe against Xeno, each with its best score.",
   "url": "https://lynxof1971.github.io/xeno/"
 }

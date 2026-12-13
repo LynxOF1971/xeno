@@ -1,7 +1,7 @@
 {
- "version": "3.3",
- "file": "xeno-3.3.bin",
- "size": 1864096,
- "md5": "ad04f14a158adf6059371b8e62a4ef70",
- "notes": "A flip clock, and a Pomodoro ring with Xeno's eyes. Press the button before a Pomodoro to pick 15, 25, 45 or 60 minutes."
+ "version": "3.4",
+ "file": "xeno-3.4.bin",
+ "size": 1876944,
+ "md5": "3d2dfe7cddf1d315007f46d681931e33",
+ "notes": "Five new games in Xeno's menu: Stack, Float, Quick tap, Memory and Tic tac toe against Xeno."
 }
