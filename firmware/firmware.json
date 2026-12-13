@@ -1,7 +1,7 @@
 {
- "version": "3.1",
- "file": "xeno-3.1.bin",
- "size": 1859648,
- "md5": "7ca606f828a75ea32df649693e9831df",
- "notes": "Glitch eyes are now five bars that tear sideways, like in xenoPet."
+ "version": "3.2",
+ "file": "xeno-3.2.bin",
+ "size": 1860000,
+ "md5": "c22db34bce3d3268ed3b81a5deb6cf42",
+ "notes": "Works with the 1.3 inch screen as well as the 0.96 inch one, and remembers its screen through updates."
 }
