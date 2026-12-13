@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "4.5.5",
-  "notes": "Games in the app: tap a game in Moods and it opens on Xeno (firmware 3.5).",
+  "versionCode": 50,
+  "versionName": "4.5.6",
+  "notes": "A tidier clock: Xeno 3.6's top line no longer runs into itself, with little phone and battery icons.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
