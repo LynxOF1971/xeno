@@ -1,7 +1,7 @@
 {
- "version": "3.4",
- "file": "xeno-3.4.bin",
- "size": 1876944,
- "md5": "3d2dfe7cddf1d315007f46d681931e33",
- "notes": "Five new games in Xeno's menu: Stack, Float, Quick tap, Memory and Tic tac toe against Xeno."
+ "version": "3.5",
+ "file": "xeno-3.5.bin",
+ "size": 1877296,
+ "md5": "3522c18de559e5f01dd08cbf70dc01d7",
+ "notes": "The Xenopeats app can now open each game on Xeno."
 }
