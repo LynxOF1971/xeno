@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "4.5.6",
-  "notes": "A tidier clock: Xeno 3.6's top line no longer runs into itself, with little phone and battery icons.",
+  "versionCode": 51,
+  "versionName": "4.5.7",
+  "notes": "iPhones connect in a snap: Xeno 3.7 waits for an iPhone or this app with no menu first, and QR codes on its screen let the iPhone Camera join its Wi-Fi and open its page.",
   "url": "https://lynxof1971.github.io/xeno/"
 }

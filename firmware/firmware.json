@@ -1,7 +1,7 @@
 {
- "version": "3.6",
- "file": "xeno-3.6.bin",
- "size": 1877664,
- "md5": "bdc01860f8bda81814a010b23d6c7769",
- "notes": "The clock's top line no longer runs into itself, with little phone and battery icons."
+ "version": "3.7",
+ "file": "xeno-3.7.bin",
+ "size": 1889072,
+ "md5": "4f916779608ca87f7d0577938fcaac02",
+ "notes": "iPhones connect more easily: no menu first, and QR codes for the Camera join Xeno's Wi-Fi and open its page."
 }
