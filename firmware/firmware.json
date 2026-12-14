@@ -1,7 +1,7 @@
 {
- "version": "3.8",
- "file": "xeno-3.8.bin",
- "size": 1892480,
- "md5": "ef27c5f2f0b93045d5327f502642ee65",
- "notes": "Notification eyes: Xeno glances at a chat bubble, an envelope or a bell when a notification comes in on your iPhone."
+ "version": "3.9",
+ "file": "xeno-3.9.bin",
+ "size": 1913024,
+ "md5": "c679693172ac59d8312514436ff90ae4",
+ "notes": "Synced lyrics from the Android app, a shorter menu that opens with one press, and iPhones on Wi-Fi with Bluetooth for songs and calls."
 }

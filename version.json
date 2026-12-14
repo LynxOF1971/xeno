@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "4.5.8",
-  "notes": "A Games tab with every game in one place, and notification eyes: Xeno 3.8 glances at a chat bubble, an envelope or a bell when a notification comes in. Only the kind of app reaches Xeno, never who or what.",
+  "versionCode": 53,
+  "versionName": "4.5.9",
+  "notes": "Synced lyrics: Xeno 3.9 shows each line of the song as it is sung. A shorter menu that opens with one press, and the song-titles switch opens by itself. iPhones connect over Wi-Fi with QR codes and add Bluetooth for songs and calls.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
