@@ -1,7 +1,7 @@
 {
- "version": "3.9",
- "file": "xeno-3.9.bin",
- "size": 1913024,
- "md5": "c679693172ac59d8312514436ff90ae4",
- "notes": "Synced lyrics from the Android app, a shorter menu that opens with one press, and iPhones on Wi-Fi with Bluetooth for songs and calls."
+ "version": "4.0",
+ "file": "xeno-4.0.bin",
+ "size": 1920912,
+ "md5": "2057c63303c61a25544e61414b10d093",
+ "notes": "Three music screens: big synced lyrics, art in six looks (Rings, Waves, Stars, Bars, Bloom, Tunnel), or the player."
 }

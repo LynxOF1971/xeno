@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "4.5.9",
-  "notes": "Synced lyrics: Xeno 3.9 shows each line of the song as it is sung. A shorter menu that opens with one press, and the song-titles switch opens by itself. iPhones connect over Wi-Fi with QR codes and add Bluetooth for songs and calls.",
+  "versionCode": 54,
+  "versionName": "4.6",
+  "notes": "Three ways to watch music on Xeno 4.0: big synced lyrics, art that moves to the music in six looks, or the player. Choose in Settings > Music on Xeno.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
