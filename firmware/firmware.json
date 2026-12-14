@@ -1,7 +1,7 @@
 {
- "version": "4.0",
- "file": "xeno-4.0.bin",
- "size": 1920912,
- "md5": "2057c63303c61a25544e61414b10d093",
- "notes": "Three music screens: big synced lyrics, art in six looks (Rings, Waves, Stars, Bars, Bloom, Tunnel), or the player."
+ "version": "4.1",
+ "file": "xeno-4.1.bin",
+ "size": 1921904,
+ "md5": "13ba7be988694880f380583d268f326c",
+ "notes": "Two ways to pair: Pair Android, and Pair non-Android with QR codes for your iPhone, Mac or PC. Friend letters wait as envelopes until you touch Xeno."
 }
