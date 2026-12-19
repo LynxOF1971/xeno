@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "4.6.2",
-  "notes": "Talk to Xeno in Bangla or English: games, timers, alarms, sleep and a little chat. Settings > Xeno AI adds hands-free \"Hello Xeno\". Xeno 4.2 shows listening and thinking faces and has a timer.",
+  "versionCode": 57,
+  "versionName": "4.6.3",
+  "notes": "A Tasks tab: write to-dos, tick them off, and Xeno reminds you when it's time. Ask Xeno how many tasks are left. Settings > Xeno AI: a Gemini key lets Xeno understand any sentence and search Google, and an ElevenLabs key gives Xeno a real voice in Bangla and English.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
