@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "4.6.1",
-  "notes": "Uninstall the old Xenopeats app first, then install this one: it has a new signature, so it cannot update over the old app. After that, Pair Android on Xeno connects it again. New: Xeno 4.1 has two ways to pair, Pair Android and Pair non-Android (QR codes for an iPhone, Mac or PC), and friend letters wait as envelopes until you touch Xeno.",
+  "versionCode": 56,
+  "versionName": "4.6.2",
+  "notes": "Talk to Xeno in Bangla or English: games, timers, alarms, sleep and a little chat. Settings > Xeno AI adds hands-free \"Hello Xeno\". Xeno 4.2 shows listening and thinking faces and has a timer.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
