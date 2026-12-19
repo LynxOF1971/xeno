@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "4.6.4",
-  "notes": "The mic stays on: talk to Xeno line after line, and tap again to stop. A game or timer stays on Xeno's screen while you keep talking.",
+  "versionCode": 59,
+  "versionName": "4.6.5",
+  "notes": "Xeno 4.3: two Xenos side by side find each other sooner (also the ESP32-S3 Xeno), and they chat and play even while Xeno shows your music.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
