@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "4.6.3",
-  "notes": "A Tasks tab: write to-dos, tick them off, and Xeno reminds you when it's time. Ask Xeno how many tasks are left. Settings > Xeno AI: a Gemini key lets Xeno understand any sentence and search Google, and an ElevenLabs key gives Xeno a real voice in Bangla and English.",
+  "versionCode": 58,
+  "versionName": "4.6.4",
+  "notes": "The mic stays on: talk to Xeno line after line, and tap again to stop. A game or timer stays on Xeno's screen while you keep talking.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
