@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "4.6.5",
-  "notes": "Xeno 4.3: two Xenos side by side find each other sooner (also the ESP32-S3 Xeno), and they chat and play even while Xeno shows your music.",
+  "versionCode": 60,
+  "versionName": "4.6.6",
+  "notes": "Xeno 4.4: with an iPhone or iPad on the home Wi-Fi, xeno.local opens again and friend requests go through. On the ESP32-C3 with an iPhone, Bluetooth now rests while Xeno is on the Wi-Fi, because the C3 has memory for one or the other.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
