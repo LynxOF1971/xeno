@@ -1,7 +1,7 @@
 {
- "version": "4.4",
- "file": "xeno-4.4.bin",
- "size": 1924624,
- "md5": "900744c014fbcd9fdd06349f6e6ea8a2",
- "notes": "With an iPhone or iPad on the home Wi-Fi, xeno.local opens again and friend requests go through. Bluetooth rests while Xeno is on the Wi-Fi."
+ "version": "4.5",
+ "file": "xeno-4.5.bin",
+ "size": 1881232,
+ "md5": "20ae8f5e09bdcc4f8c7a05e27b5bee26",
+ "notes": "A lighter Xeno: the voice assistant's faces and timer are gone. Everything else stays."
 }

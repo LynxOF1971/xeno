@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "4.6.6",
-  "notes": "Xeno 4.4: with an iPhone or iPad on the home Wi-Fi, xeno.local opens again and friend requests go through. On the ESP32-C3 with an iPhone, Bluetooth now rests while Xeno is on the Wi-Fi, because the C3 has memory for one or the other.",
+  "versionCode": 62,
+  "versionName": "4.6.8",
+  "notes": "Never lose Xeno: Going out tells you if Xeno is left behind, with its own sound, the last place on a map, and a ring when you are near. A demo shows how after the update. Xeno 4.5. The voice assistant is gone, and so is the microphone permission.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
