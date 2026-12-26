@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "4.6.8",
-  "notes": "Never lose Xeno: Going out tells you if Xeno is left behind, with its own sound, the last place on a map, and a ring when you are near. A demo shows how after the update. Xeno 4.5. The voice assistant is gone, and so is the microphone permission.",
+  "versionCode": 63,
+  "versionName": "4.6.9",
+  "notes": "Xeno on your home screen: a widget with your own Xeno, its next alarm and your tasks. Tap a mood and Xeno shows it, or tap Connect when it is away.",
   "url": "https://lynxof1971.github.io/xeno/"
 }
