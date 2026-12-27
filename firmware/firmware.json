@@ -1,7 +1,7 @@
 {
- "version": "4.5",
- "file": "xeno-4.5.bin",
- "size": 1881232,
- "md5": "20ae8f5e09bdcc4f8c7a05e27b5bee26",
- "notes": "A lighter Xeno: the voice assistant's faces and timer are gone. Everything else stays."
+ "version": "4.6",
+ "file": "xeno-4.6.bin",
+ "size": 1883456,
+ "md5": "9995a4217592cc3547e930a4cc98a0e9",
+ "notes": "Xeno's new look on its page: a round head without horns."
 }
